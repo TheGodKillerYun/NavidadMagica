@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "nombre": "Esferas Rojas Premium",
+        "descripcion": "Set de 12 esferas de vidrio soplado, acabado mate y brillante.",
+        "precio": 450.00,
+        "imagen": "product1.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Listones Dorados",
+        "descripcion": "Rollo de 50 metros de listón satinado para envolver o decorar.",
+        "precio": 180.50,
+        "imagen": "product2.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Árbol de 1.80 m",
+        "descripcion": "Árbol de pino artificial de alta densidad, fácil de armar.",
+        "precio": 2999.00,
+        "imagen": "product3.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Serie LED de Colores",
+        "descripcion": "Serie de 300 luces LED multicolores, uso interior y exterior.",
+        "precio": 350.00,
+        "imagen": "product4.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Coronas Decorativas",
+        "descripcion": "Corona de ramas de pino natural, con bayas y piñas.",
+        "precio": 520.00,
+        "imagen": "product5.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Figuras de Santa",
+        "descripcion": "Figura de Santa Claus de 40 cm, ideal para chimenea.",
+        "precio": 899.00,
+        "imagen": "product6.jpg"
+    },
+    {
+        "id": 7,
+        "nombre": "Cojines Temáticos",
+        "descripcion": "Set de 2 cojines bordados con diseños de renos y copos de nieve.",
+        "precio": 650.00,
+        "imagen": "product7.jpg"
+    }
+]
